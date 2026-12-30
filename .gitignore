@@ -1,0 +1,61 @@
+# Python & Node environments
+.venv/
+**/__pycache__/
+*.py[cod]
+**/node_modules/
+_temp_install/
+incoming_skills/
+.agents/
+
+# User video projects (keep only _template structure)
+projects/*
+!projects/_template/
+!projects/_template/**
+
+# Downloaded media, fonts, HDRIs & add-on zips (auto-fetched by setup.ps1)
+shared-assets/fonts/*.ttf
+shared-assets/fonts/*.otf
+shared-assets/hdris/*.hdr
+shared-assets/hdris/*.exr
+shared-assets/sfx/*
+shared-assets/luts/*
+shared-assets/music/*
+shared-assets/brand/*
+shared-assets/voxel-assets/*
+!shared-assets/**/.gitkeep
+engines/blender-addons/*.zip
+!engines/blender-addons/.gitkeep
+
+# Cloned third-party engines (auto-installed by setup.ps1)
+engines/remotion-base/
+engines/cartoon-studio/
+
+# Third-party upstream skills (auto-installed by setup.ps1; keep our custom/ported skills tracked)
+.agent/skills/*
+!.agent/skills/video-director/
+!.agent/skills/video-text-behind-person/
+!.agent/skills/video-realistic-ai/
+!.agent/skills/video-cartoon-2d/
+!.agent/skills/video-blender-3d/
+!.agent/skills/voxel-lyric-video/
+!.agent/skills/editorial-talking-short/
+!.agent/skills/paper-collage-reel/
+!.agent/skills/video-thumbnail/
+
+# Exclude copyrighted sample creator photos from paper-collage-reel (keep generic safezone.png)
+.agent/skills/paper-collage-reel/assets/*
+!.agent/skills/paper-collage-reel/assets/safezone.png
+
+# Exclude third-party blender-skills copied reference files (auto-fetched by setup.ps1)
+.agent/skills/video-blender-3d/references/
+
+# OS & temporary artifacts
+.DS_Store
+Thumbs.db
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.blend
+*.blend1
+cache/

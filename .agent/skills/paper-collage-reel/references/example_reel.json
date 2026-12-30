@@ -1,0 +1,567 @@
+{
+ "voice": "voice.wav",
+ "words": "words2.json",
+ "scenes": [
+  {
+   "type": "red_carpet",
+   "a": 0,
+   "b": 68,
+   "body": "cut/body_000.30.png",
+   "body_x": 560,
+   "body_w": 400,
+   "heads": [
+    {
+     "at": 0,
+     "img": "cut2/head_000.55.png"
+    },
+    {
+     "at": 19,
+     "img": "cut2/head_001.30.png"
+    },
+    {
+     "at": 43,
+     "img": "cut2/head_002.30.png"
+    },
+    {
+     "at": 54,
+     "img": "cut2/head_002.60.png"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "a": 68,
+   "b": 146,
+   "heads": [
+    {
+     "at": 0,
+     "img": "cut2/head_004.10.png"
+    },
+    {
+     "at": 28,
+     "img": "cut2/head_005.20.png"
+    },
+    {
+     "at": 47,
+     "img": "cut2/head_006.00.png"
+    },
+    {
+     "at": 60,
+     "img": "cut2/head_006.40.png"
+    }
+   ],
+   "in": {
+    "type": "star",
+    "keep": true,
+    "at": [
+     555,
+     839
+    ]
+   }
+  },
+  {
+   "type": "photo_cards",
+   "a": 146,
+   "b": 211,
+   "clips": [
+    "clips/01_fantasy.mp4",
+    "clips/02_castle.mp4",
+    "clips/03_city.mp4"
+   ],
+   "in": {
+    "type": "star",
+    "color": "red",
+    "at": [
+     510,
+     1400
+    ]
+   }
+  },
+  {
+   "type": "drive",
+   "a": 211,
+   "b": 313,
+   "bust": "cut3/bust",
+   "clips": [
+    "clips/01_fantasy.mp4",
+    "clips/02_castle.mp4",
+    "clips/03_city.mp4"
+   ],
+   "exit": 400,
+   "in": {
+    "type": "diagonal",
+    "slope": 113,
+    "len": 14
+   }
+  },
+  {
+   "type": "spin",
+   "a": 313,
+   "b": 384,
+   "turn": 53,
+   "from": 12,
+   "in": {
+    "type": "portal",
+    "at": [
+     325,
+     860
+    ]
+   }
+  },
+  {
+   "type": "host",
+   "a": 384,
+   "b": 446,
+   "src": "host/take_1.mp4",
+   "start": 18.75,
+   "zoom": 1.42,
+   "zoom_at": [
+    706,
+    748
+   ],
+   "in": {
+    "type": "iris",
+    "at": [
+     500,
+     690
+    ]
+   }
+  },
+  {
+   "type": "paper",
+   "a": 446,
+   "b": 540,
+   "subjects": [
+    "Childhood.png",
+    "Curiosity.png"
+   ],
+   "swap": [
+    44
+   ],
+   "w": [
+    930,
+    1100
+   ],
+   "x": [
+    570,
+    600
+   ],
+   "y": 1066
+  },
+  {
+   "type": "bloom",
+   "a": 540,
+   "b": 619,
+   "clip": {
+    "src": "clips/02_castle.mp4",
+    "start": 9.9
+   },
+   "mask": "castlemask.png",
+   "in": {
+    "type": "pan"
+   }
+  },
+  {
+   "type": "host",
+   "a": 619,
+   "b": 706,
+   "src": "host/take_2.mp4",
+   "start": 0.209,
+   "zoom": 1.42,
+   "zoom_at": [
+    706,
+    748
+   ]
+  },
+  {
+   "type": "clip",
+   "a": 706,
+   "b": 759,
+   "src": "clips/broll.mp4",
+   "start": 15.07,
+   "speed": 0.74
+  },
+  {
+   "type": "comments",
+   "y": 920,
+   "a": 759,
+   "b": 876,
+   "folder": "slips"
+  },
+  {
+   "type": "clip",
+   "a": 876,
+   "b": 930,
+   "src": "clips/broll.mp4",
+   "start": 34.45,
+   "speed": 0.98
+  },
+  {
+   "type": "clip",
+   "a": 930,
+   "b": 988,
+   "src": "clips/broll.mp4",
+   "start": 41.1,
+   "speed": 0.8
+  },
+  {
+   "type": "typewriter",
+   "a": 988,
+   "b": 1021,
+   "clip": {
+    "src": "clips/broll.mp4",
+    "start": 43.4,
+    "speed": 0.65
+   },
+   "exit": 400
+  },
+  {
+   "type": "projector",
+   "a": 1021,
+   "b": 1084,
+   "fly": 45,
+   "stills": [
+    "stills2/0.jpg",
+    "stills2/1.jpg",
+    "stills2/2.jpg",
+    "stills2/3.jpg",
+    "stills2/4.jpg",
+    "stills2/5.jpg",
+    "stills2/6.jpg",
+    "stills2/7.jpg",
+    "stills2/8.jpg",
+    "stills2/9.jpg"
+   ],
+   "next": {
+    "src": "clips/01_fantasy.mp4",
+    "start": 4.283
+   },
+   "focus": [
+    470,
+    850
+   ],
+   "in": {
+    "type": "torn"
+   }
+  },
+  {
+   "type": "clip",
+   "a": 1084,
+   "b": 1160,
+   "src": "clips/01_fantasy.mp4",
+   "start": 6.2
+  },
+  {
+   "type": "host",
+   "a": 1160,
+   "b": 1231,
+   "src": "host/take_2.mp4",
+   "start": 26.416,
+   "zoom": 1.42,
+   "zoom_at": [
+    706,
+    748
+   ]
+  },
+  {
+   "type": "host",
+   "a": 1231,
+   "b": 1322,
+   "src": "host/cta.mp4",
+   "start": 0.167,
+   "zoom": 1.42,
+   "zoom_at": [
+    706,
+    748
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "a": 0,
+   "b": 33,
+   "lead": "Hi, I'm",
+   "accent": "Kareema.",
+   "ink": "ink",
+   "mark": {
+    "kind": "arrow",
+    "color": "inkred"
+   }
+  },
+  {
+   "a": 33,
+   "b": 70,
+   "lead": "and I am an",
+   "accent": "AI creator.",
+   "ink": "ink",
+   "mark": {
+    "kind": "under",
+    "color": "inkred"
+   }
+  },
+  {
+   "a": 70,
+   "b": 106,
+   "lead": "Lately, the number",
+   "accent": "one question",
+   "y": 356,
+   "right": 880,
+   "mark": {
+    "kind": "ring",
+    "color": "lemon"
+   }
+  },
+  {
+   "a": 106,
+   "b": 150,
+   "lead": "people keep",
+   "accent": "asking me is",
+   "mark": {
+    "kind": "arrow",
+    "color": "lemon",
+    "scale": 0.5,
+    "dx": 14,
+    "dy": 14
+   },
+   "right": 790
+  },
+  {
+   "a": 150,
+   "b": 176,
+   "lead": "What does it",
+   "accent": "actually take",
+   "italic": true
+  },
+  {
+   "a": 176,
+   "b": 217,
+   "lead": "to make a",
+   "accent": "good AI film?",
+   "italic": true
+  },
+  {
+   "a": 220,
+   "b": 257,
+   "lead": "Whenever I think",
+   "accent": "about the answer,",
+   "ink": "ink"
+  },
+  {
+   "a": 257,
+   "b": 276,
+   "lead": "I look",
+   "accent": "back at",
+   "ink": "ink"
+  },
+  {
+   "a": 276,
+   "b": 317,
+   "lead": "all the projects",
+   "accent": "I've created.",
+   "ink": "ink",
+   "mark": {
+    "kind": "under",
+    "color": "inkred"
+   }
+  },
+  {
+   "a": 320,
+   "b": 347,
+   "lead": "And even though",
+   "accent": "all of those videos",
+   "italic": true,
+   "y": 1400,
+   "px": 58
+  },
+  {
+   "a": 347,
+   "b": 385,
+   "lead": "look completely",
+   "accent": "different,",
+   "italic": true,
+   "y": 1400,
+   "px": 58
+  },
+  {
+   "a": 385,
+   "b": 403,
+   "live": "I realized",
+   "y": 1290
+  },
+  {
+   "a": 403,
+   "b": 446,
+   "live": "they're all rooted in\nthe same thing.",
+   "y": 1290
+  },
+  {
+   "a": 446,
+   "b": 490,
+   "lead": "That feeling",
+   "accent": "from childhood.",
+   "ink": "ink"
+  },
+  {
+   "a": 490,
+   "b": 540,
+   "lead": "That sense",
+   "accent": "of curiosity,",
+   "ink": "ink"
+  },
+  {
+   "a": 543,
+   "b": 569,
+   "lead": "big",
+   "accent": "imagination,",
+   "ink": "ink"
+  },
+  {
+   "a": 571,
+   "b": 597,
+   "lead": "and getting",
+   "accent": "completely",
+   "italic": true,
+   "soft": true,
+   "y": 1400
+  },
+  {
+   "a": 597,
+   "b": 619,
+   "lead": "lost in a",
+   "accent": "story.",
+   "italic": true,
+   "soft": true,
+   "y": 1400
+  },
+  {
+   "a": 619,
+   "b": 643,
+   "live": "I always try",
+   "y": 1290
+  },
+  {
+   "a": 643,
+   "b": 673,
+   "live": "to put a piece\nof that feeling",
+   "y": 1290
+  },
+  {
+   "a": 673,
+   "b": 706,
+   "live": "into my videos.",
+   "y": 1290
+  },
+  {
+   "a": 706,
+   "b": 759,
+   "live": "Because at the\nend of the day,",
+   "y": 1400
+  },
+  {
+   "a": 759,
+   "b": 782,
+   "live": "making the viewer",
+   "y": 1290
+  },
+  {
+   "a": 782,
+   "b": 817,
+   "live": "actually feel\nsomething",
+   "y": 1290
+  },
+  {
+   "a": 817,
+   "b": 841,
+   "live": "is the real key",
+   "y": 1290
+  },
+  {
+   "a": 841,
+   "b": 876,
+   "live": "to making\ngood content.",
+   "y": 1290
+  },
+  {
+   "a": 876,
+   "b": 898,
+   "live": "That's also why",
+   "y": 1400
+  },
+  {
+   "a": 898,
+   "b": 930,
+   "live": "I've been wanting\nto share more",
+   "y": 1400
+  },
+  {
+   "a": 930,
+   "b": 988,
+   "lead": "about how I approach",
+   "accent": "my projects,",
+   "italic": true,
+   "ink": "ink"
+  },
+  {
+   "a": 988,
+   "b": 1026,
+   "lead": "from the",
+   "accent": "first idea",
+   "ink": "ink",
+   "italic": true,
+   "accent_ink": "#bb102c"
+  },
+  {
+   "a": 1030,
+   "b": 1071,
+   "lead": "all the way to",
+   "accent": "the final cut,",
+   "italic": true,
+   "y": 540
+  },
+  {
+   "a": 1074,
+   "b": 1101,
+   "live": "so you can bring",
+   "y": 560,
+   "x": 560
+  },
+  {
+   "a": 1101,
+   "b": 1131,
+   "live": "your own stories\nto life",
+   "y": 560,
+   "x": 560
+  },
+  {
+   "a": 1131,
+   "b": 1160,
+   "live": "the same way.",
+   "y": 560,
+   "x": 560
+  },
+  {
+   "a": 1160,
+   "b": 1192,
+   "live": "I'm breaking\nall of that down",
+   "y": 1290
+  },
+  {
+   "a": 1192,
+   "b": 1237,
+   "live": "in my upcoming\nlive masterclass.",
+   "y": 1290
+  },
+  {
+   "a": 1237,
+   "b": 1283,
+   "live": "Comment “WORD”\nbelow",
+   "y": 1290
+  },
+  {
+   "a": 1283,
+   "b": 1322,
+   "live": "and I'll DM you\nthe link!",
+   "y": 1290
+  }
+ ]
+}
