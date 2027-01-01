@@ -28,6 +28,7 @@ Use this skill first for any multi-scene or multi-style video brief inside `D:\V
      - Product promos / shot craft: `video-shotcraft`, `anything2explainer`
      - 3D Web / Three.js: `threejs-*` (inside `engines/remotion-base`)
      - 3D Blender: `video-blender-3d` (local Eevee check -> Colab GPU Cycles render)
+     - Roblox / "In the Town" / "Aura" blocky 3D WebGL reels ONLY: `aura-reel` (projects in `projects/roblox/<slug>/`; isolated from `voxel-lyric-video`, `editorial-talking-short`, and `paper-collage-reel`; mandatory low-res preview + QA check + user approval before full-res render)
      - 2D Hand-painted cartoon: `video-cartoon-2d` (`engines/cartoon-studio`)
      - Text behind person: `video-text-behind-person`
      - Realistic AI clips / B-roll: `video-realistic-ai`

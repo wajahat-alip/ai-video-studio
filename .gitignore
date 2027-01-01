@@ -3,14 +3,21 @@
 **/__pycache__/
 *.py[cod]
 **/node_modules/
+.agent/skills/aura-reel/engine/node_modules/
+.agent/skills/aura-reel/engine/chrome/
+.agent/skills/aura-reel/engine/bake/
+.agent/skills/aura-reel/engine/out/
 _temp_install/
 incoming_skills/
 .agents/
 
-# User video projects (keep only _template structure)
+# User video projects (keep only _template and empty roblox category structure)
 projects/*
 !projects/_template/
 !projects/_template/**
+!projects/roblox/
+projects/roblox/*
+!projects/roblox/.gitkeep
 
 # Downloaded media, fonts, HDRIs & add-on zips (auto-fetched by setup.ps1)
 shared-assets/fonts/*.ttf
@@ -41,6 +48,11 @@ engines/cartoon-studio/
 !.agent/skills/editorial-talking-short/
 !.agent/skills/paper-collage-reel/
 !.agent/skills/video-thumbnail/
+!.agent/skills/aura-reel/
+.agent/skills/aura-reel/*
+!.agent/skills/aura-reel/references/
+.agent/skills/aura-reel/references/*
+!.agent/skills/aura-reel/references/studio-integration.md
 
 # Exclude copyrighted sample creator photos from paper-collage-reel (keep generic safezone.png)
 .agent/skills/paper-collage-reel/assets/*
